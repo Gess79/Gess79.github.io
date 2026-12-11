@@ -34,6 +34,20 @@ h2 { color: var(--slate); margin-top: 2rem; border-bottom: 2px solid var(--amber
 
 a { color: #A9532A; }
 
+.actions { margin: 1.5rem 0; }
+.actions a {
+  display: inline-block;
+  margin: 0 .5rem .5rem 0;
+  padding: .45rem .9rem;
+  background: var(--amber);
+  color: #1B2A2F;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.qr { width: 160px; height: auto; background: #fff; padding: 8px; }
+
 .lang { float: right; font-size: .95rem; }
 .lang a { color: var(--cream); font-weight: 400; }
 
